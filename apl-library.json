@@ -1,0 +1,20 @@
+{
+  "name": "statefun",
+  "package": "apache-flink-statefun",
+  "version": "1.0.0",
+  "title": "مكتبة statefun للغة APL",
+  "description": "مكتبة statefun للغة APL. كلمات عربية للغة APL تلف حزمة statefun.",
+  "entry": "statefun_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apache-flink-statefun"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "statefun"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-statefun"
+}
